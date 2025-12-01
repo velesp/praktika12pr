@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #242424, #1a1a1a, #070707);
+    color: white;
+}
+
+.container {
+    width: 85%;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 25px;
+    background: rgba(255,255,255,0.05);
+    box-shadow: 0 0 25px rgba(7, 7, 7, 0.6);
+    border-radius: 25px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.intro {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.main-photo {
+    width: 100%;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 0 20px rgba(7, 3, 3, 0.6);
+}
+
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0 35px 0;
+    background: rgba(255,255,255,0.06);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.info-table th,
+.info-table td {
+    padding: 14px;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.info-table th {
+    background: rgba(255,255,255,0.15);
+    font-size: 18px;
+}
+
+.about-section,
+.tech-section {
+    background: rgba(255,255,255,0.08);
+    padding: 20px;
+    border-radius: 18px;
+    margin-bottom: 35px;
+}
+
+.tech-list {
+    padding-left: 20px;
+    font-size: 18px;
+}
+
+.tech-list li {
+    margin-bottom: 8px;
+    padding-left: 10px;
+    border-left: 4px solid #ffffff55;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 25px;
+    opacity: 0.6;
+    font-size: 14px;
+}
